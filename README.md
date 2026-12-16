@@ -9,7 +9,7 @@ Seminario de tres horas. El objetivo es analizar datos con Excel y combinarlo co
 1. Descargar y descomprimir el repositorio completo. No abrir el ZIP como si fuese una carpeta de trabajo.
 2. Abrir `Curso_Excel_Produccion_PGPE.pdf`. El archivo `.tex` permite editar la presentación (compilar dos veces con pdfLaTeX).
 3. Se recomienda Excel de escritorio, con Herramientas para análisis activado. Algunas opciones, especialmente Hoja de previsión, varían entre versiones y sistemas operativos.
-4. Instalar R y RStudio y abrir `Excel_R_PGPE.Rproj`. Instalar el paquete `openxlsx` una sola vez: `install.packages("openxlsx")`. Ejecutar los scripts por bloques, desde la raíz del proyecto. Si no se dispone de R, se pueden consultar los resultados ya calculados.
+4. Instalar R y RStudio y abrir `Excel_R_PGPE.Rproj`. Instalar los paquetes una sola vez: `install.packages(c("openxlsx", "forecast"))`. El paquete `forecast` solo es necesario para los modelos ARIMA del script 04. Ejecutar los scripts por bloques, desde la raíz del proyecto. Si no se dispone de R, se pueden consultar los resultados ya calculados.
 
 ## Organización de la sesión
 
@@ -21,7 +21,7 @@ Seminario de tres horas. El objetivo es analizar datos con Excel y combinarlo co
 | 80–90 | Descanso | |
 | 90–125 | Series temporales y evaluación | Semanas |
 | 125–160 | Regresión lineal y diagnóstico en R | stackloss, script 01 |
-| 160–180 | Automatización de informes | script 02 |
+| 160–180 | Automatización de informes y actualización de plantillas | scripts 02 y 04 |
 
 La distribución de tiempos es orientativa. Adaptar el número de ejercicios al tiempo disponible. Para comparar los cuatro métodos de previsión se necesita calcular previamente el suavizado exponencial del ejercicio 7 (alfa = 0.2).
 
@@ -36,8 +36,9 @@ La distribución de tiempos es orientativa. Adaptar el número de ejercicios al 
 | 01_Diagnostico_regresion.R | Regresión lineal múltiple, residuos, Mahalanobis y Cook, análisis de sensibilidad | Resultados/diagnostico_generado.xlsx |
 | 02_Generacion_informe.R | Agregación y exportación de indicadores por país, producto y semana | Resultados/informe_ventas.xlsx |
 | 03_Series_temporales.R | Comparar previsiones ingenua, media de 4 semanas, suavizado exponencial simple y regresión lineal | Resultados/prevision_R.xlsx |
+| 04_Plantilla_serie_temporal.R | Imputación de temperaturas, actualización de la plantilla original, ARIMA y previsiones de tres días | Resultados/serie_temporal_plantilla_edit.xlsx |
 
-Los scripts no modifican la base de origen. Se han escrito para R + openxlsx; no han podido ejecutarse en el entorno de creación del repositorio, que no dispone de R. Los resultados de referencia sí se han calculado y comprobado de forma independiente con Python.
+Los scripts no modifican los ficheros de origen. Se han escrito para R + openxlsx (y forecast para el bloque ARIMA); no han podido ejecutarse en el entorno de creación del repositorio, que no dispone de R. Los resultados de referencia sí se han calculado y comprobado de forma independiente con Python.
 
 ## Resultados de referencia
 
@@ -49,7 +50,7 @@ Los scripts no modifican la base de origen. Se han escrito para R + openxlsx; no
 
 - `Material_adicional/Excel_y_R.md`: guía breve actualizada de openxlsx (lectura, escritura, estilos y plantillas).
 - `Material_adicional/Excel_y_R_original.pdf`: material del curso anterior; usar la guía actualizada para los argumentos de lectura/escritura.
-- `Material_adicional/serie_temporal_plantilla.xlsx`: plantilla original de airquality, para práctica adicional de imputación; no necesaria para la sesión principal.
-- `Material_adicional/Ejercicios_complementarios.md`: actividades opcionales, incluido un pequeño dashboard de indicadores.
+- `Material_adicional/serie_temporal_plantilla.xlsx`: plantilla original de airquality con gráfico, utilizada en los ejercicios 13 y 14. Contiene 153 días y siete temperaturas ausentes. El script 04 guarda una copia, sin modificar la plantilla original. Cerrar la copia en Excel antes de volver a guardarla desde R. Comprobar el gráfico al abrirla (según la versión de Excel puede ser necesario actualizarlo).
+- `Material_adicional/Ejercicios_complementarios.md`: actividades complementarias, incluido un pequeño dashboard de indicadores.
 
 `Resultados/informe_ventas_ejemplo.xlsx` contiene una versión precalculada del informe de ventas, útil si el script 02 no se puede ejecutar durante la sesión. `Plantillas/informe_ventas_plantilla.xlsx` sirve para el ejemplo de actualización de plantillas de la guía Excel y R.

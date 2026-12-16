@@ -10,7 +10,7 @@
 
 ## 2. Serie temporal y datos ausentes
 
-Abrir `Material_adicional/serie_temporal_plantilla.xlsx`, con datos de `airquality`. Localizar los datos faltantes de cada variable. Comparar media global e interpolación lineal para huecos internos, si los hay; distinguir valores faltantes de ceros. En R, `approx()` puede interpolar observaciones interiores usando sus índices temporales (no usar observaciones posteriores al periodo de entrenamiento para evaluar una previsión). No imputar automáticamente si no se conoce el mecanismo de ausencia.
+Abrir `Material_adicional/serie_temporal_plantilla.xlsx`, con datos de `airquality`. Después del ejercicio 13 y de ejecutar el script 04, localizar los datos faltantes de cada variable en la plantilla original. Comparar media global e interpolación lineal para huecos internos, si los hay; distinguir valores faltantes de ceros. En R, `approx()` puede interpolar observaciones interiores usando sus índices temporales (no usar observaciones posteriores al periodo de entrenamiento para evaluar una previsión). No imputar automáticamente si no se conoce el mecanismo de ausencia.
 
 ## 3. Previsiones en R
 
