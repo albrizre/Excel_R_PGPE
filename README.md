@@ -1,9 +1,5 @@
 # Excel para el análisis de datos — Máster PGPE
 
-Álvaro Briz-Redón · Departamento de Estadística e Investigación Operativa · Universitat de València · Curso 2026–2027.
-
-Seminario de tres horas. El objetivo es analizar datos con Excel y combinarlo con R para tareas estadísticas específicas y generación automática de informes.
-
 ## Antes de comenzar
 
 1. Descargar y descomprimir el repositorio completo. No abrir el ZIP como si fuese una carpeta de trabajo.
