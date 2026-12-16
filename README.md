@@ -7,23 +7,9 @@ Seminario de tres horas. El objetivo es analizar datos con Excel y combinarlo co
 ## Antes de comenzar
 
 1. Descargar y descomprimir el repositorio completo. No abrir el ZIP como si fuese una carpeta de trabajo.
-2. Abrir `Curso_Excel_Produccion_PGPE.pdf`. El archivo `.tex` permite editar la presentación (compilar dos veces con pdfLaTeX).
+2. Abrir `Curso_Excel_Produccion_PGPE.pdf`.
 3. Se recomienda Excel de escritorio, con Herramientas para análisis activado. Algunas opciones, especialmente Hoja de previsión, varían entre versiones y sistemas operativos.
 4. Instalar R y RStudio y abrir `Excel_R_PGPE.Rproj`. Instalar los paquetes una sola vez: `install.packages(c("openxlsx", "forecast"))`. El paquete `forecast` solo es necesario para los modelos ARIMA del script 04. Ejecutar los scripts por bloques, desde la raíz del proyecto. Si no se dispone de R, se pueden consultar los resultados ya calculados.
-
-## Organización de la sesión
-
-| Minutos | Contenido | Material |
-|---|---|---|
-| 0–15 | Preparación de los datos | Ventas |
-| 15–50 | Tablas dinámicas e indicadores | Ventas, Pedidos |
-| 50–80 | Descriptiva y contraste de Welch | Comparacion |
-| 80–90 | Descanso | |
-| 90–125 | Series temporales y evaluación | Semanas |
-| 125–160 | Regresión lineal y diagnóstico en R | stackloss, script 01 |
-| 160–180 | Automatización de informes y actualización de plantillas | scripts 02 y 04 |
-
-La distribución de tiempos es orientativa. Adaptar el número de ejercicios al tiempo disponible. Para comparar los cuatro métodos de previsión se necesita calcular previamente el suavizado exponencial del ejercicio 7 (alfa = 0.2).
 
 ## Datos
 
